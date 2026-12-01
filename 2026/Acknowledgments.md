@@ -108,6 +108,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | Jakub Ciolek | [CVE-2026-100976](5929/CVE-2026-100976.json) | [5929.json](5929/5929.json) | [5929.md](5929/5929.md) |
 | James Kennedy | [CVE-2026-24212](5830/CVE-2026-24212.json) | [5830.json](5830/5830.json) | [5830.md](5830/5830.md) |
 | Javohir Abduxalilov (JavaSec.uz member of TuranSec) | [CVE-2025-33233](5761/CVE-2025-33233.json) | [5761.json](5761/5761.json) | [5761.md](5761/5761.md) |
+| Javohir Abduxalilov (JavaSec.uz) working with TrendAI Zero Day Initiative | [CVE-2026-100961](5932/CVE-2026-100961.json) | [5932.json](5932/5932.json) | [5932.md](5932/5932.md) |
 | Javohir Abduxalilov working with Trend Micro Zero Day Initiative | [CVE-2026-24162](5838/CVE-2026-24162.json) | [5838.json](5838/5838.json) | [5838.md](5838/5838.md) |
 | Jeff Leaming | [CVE-2026-24218](5835/CVE-2026-24218.json) | [5835.json](5835/5835.json) | [5835.md](5835/5835.md) |
 | Ji'an Zhou, Lei Lu | [CVE-2026-47560](5861/CVE-2026-47560.json) | [5861.json](5861/5861.json) | [5861.md](5861/5861.md) |

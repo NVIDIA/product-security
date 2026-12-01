@@ -2,6 +2,7 @@
 
 | Bulletin ID | Title | Initial Publication Date | Updated Publication Date | CVEs |
 |-------------|-------|-------------------------|-------------------------|------|
+| [5932](5932/5932.md) | Security Bulletin: NVIDIA NVTabular - December 2026 | 2026-12-01 | 2026-12-01 | [CVE-2026-100961](5932/CVE-2026-100961.json) |
 | [5894](5894/5894.md) | Security Bulletin: NVIDIA Jetson Xavier Series, Jetson Orin Series, Jetson Thor Series, and IGX Thor Devices - November 2026 | 2026-11-24 | 2026-11-24 | [CVE-2026-65135](5894/CVE-2026-65135.json), [CVE-2026-65136](5894/CVE-2026-65136.json), [CVE-2026-65154](5894/CVE-2026-65154.json), [CVE-2026-65155](5894/CVE-2026-65155.json), [CVE-2026-65156](5894/CVE-2026-65156.json), [CVE-2026-65157](5894/CVE-2026-65157.json), [CVE-2026-65158](5894/CVE-2026-65158.json), [CVE-2026-65159](5894/CVE-2026-65159.json), [CVE-2026-65137](5894/CVE-2026-65137.json), [CVE-2026-100991](5894/CVE-2026-100991.json) |
 | [5923](5923/5923.md) | Security Bulletin: NVIDIA Triton Inference Server - November 2026 | 2026-11-24 | 2026-11-24 | [CVE-2026-100965](5923/CVE-2026-100965.json), [CVE-2026-100969](5923/CVE-2026-100969.json) |
 | [5928](5928/5928.md) | Security Bulletin: NVIDIA AIStore Framework - November 2026 | 2026-11-24 | 2026-11-24 | [CVE-2026-100986](5928/CVE-2026-100986.json), [CVE-2026-65175](5928/CVE-2026-65175.json), [CVE-2026-100985](5928/CVE-2026-100985.json) |
