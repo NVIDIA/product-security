@@ -1,0 +1,607 @@
+{
+    "document": {
+        "aggregate_severity": {
+            "namespace": "https://www.first.org/cvss/v3.1/specification-document#Qualitative-Severity-Rating-Scale",
+            "text": "HIGH"
+        },
+        "category": "csaf_security_advisory",
+        "csaf_version": "2.0",
+        "distribution": {
+            "text": "Copyright \u00a9 2026 NVIDIA Corporation. All rights reserved.",
+            "tlp": {
+                "label": "WHITE",
+                "url": "https://www.first.org/tlp/"
+            }
+        },
+        "lang": "en",
+        "notes": [
+            {
+                "category": "details",
+                "text": "1167559",
+                "title": "Product Information Delivery"
+            },
+            {
+                "category": "details",
+                "text": "TB-07069-069_v01",
+                "title": "Part Number"
+            },
+            {
+                "category": "details",
+                "text": "true",
+                "title": "Contains Firmware"
+            },
+            {
+                "category": "details",
+                "text": "GPU:GPU",
+                "title": "Product Team"
+            },
+            {
+                "category": "summary",
+                "text": "NVIDIA has released a software security update for NVIDIA GPU Display Driver to address the issues that are disclosed in this bulletin.<br/>To protect your system, download and install this software update through the <a href=\"https://www.nvidia.com/Download/index.aspx\">NVIDIA Driver Downloads</a> page or, for the vGPU software and Cloud Gaming updates, through the <a href=\"https://www.nvidia.com/content/nvidia/en-us/cloud-gaming/cloud-gaming-downloads.html\">NVIDIA Licensing Portal</a>.",
+                "title": "Summary"
+            },
+            {
+                "category": "details",
+                "text": "The following table lists the NVIDIA software products affected, display driver versions affected, and the updated version available from nvidia.com that includes this security update. Download the updates from the <a href=\"https://www.nvidia.com/Download/index.aspx\">NVIDIA Driver Downloads</a> page.",
+                "title": "Security Update Notes"
+            },
+            {
+                "category": "details",
+                "text": "Refer to the Security Updates sections for the version to install",
+                "title": "Mitigation Notes"
+            },
+            {
+                "category": "details",
+                "text": "<ul><li>You may release the non-partner-preview GPU display drivers listed in this partner security bulletin after the embargo has been lifted.&nbsp;</li><li><span style=\"color: var(--text-color-primary); font-family: var(--psirt-font-family-sans);\">Versions listed above might be different from the versions listed in the public</span>&nbsp;security bulletin.&nbsp;</li><li><span style=\"color: var(--text-color-primary); font-family: var(--psirt-font-family-sans);\">The table above might not be a comprehensive list of all supported versions or</span>&nbsp;branch releases that are affected and might be updated as more information becomes available.&nbsp;</li><li><span style=\"color: var(--text-color-primary); font-family: var(--psirt-font-family-sans);\">Earlier GPU software branch releases that support these products might also be</span>&nbsp;affected. If you are using an earlier branch release for which an update version is not listed above, upgrade to the latest branch release.</li></ul><ul><li>vGPU software drivers that are available on the partner availability dates will not be certified drivers and are provided for partner testing purposes only. These drivers should not be shared publicly even after the embargo is lifted.&nbsp;</li><li><span style=\"color: var(--text-color-primary); font-family: var(--psirt-font-family-sans);\">Certified vGPU software drivers will be available in the Enterprise Portal at public&nbsp;</span>availability.&nbsp;</li><li><span style=\"color: var(--text-color-primary); font-family: var(--psirt-font-family-sans);\">Versions listed above might be different from the versions listed in the public&nbsp;</span>security bulletin.&nbsp;</li><li><span style=\"color: var(--text-color-primary); font-family: var(--psirt-font-family-sans);\">The table above might not be a comprehensive list of all supported versions or&nbsp;</span>branch releases that are affected and might be updated as more information becomes available.&nbsp;</li><li>Earlier GPU software branch releases that support these products might also be affected. If you are using an earlier branch release for which an update version is not listed above, upgrade to the latest branch release.&nbsp;</li></ul><ul><li>This issue was found externally.&nbsp;</li></ul>",
+                "title": "Bulletin Notes"
+            },
+            {
+                "category": "legal_disclaimer",
+                "text": "ALL NVIDIA INFORMATION, DESIGN SPECIFICATIONS, REFERENCE BOARDS, FILES, DRAWINGS, DIAGNOSTICS, LISTS, AND OTHER DOCUMENTS (TOGETHER AND SEPARATELY, \"MATERIALS\") ARE BEING PROVIDED \"AS IS.\" NVIDIA MAKES NO WARRANTIES, EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE WITH RESPECT TO THE MATERIALS, AND ALL EXPRESS OR IMPLIED CONDITIONS, REPRESENTATIONS AND WARRANTIES, INCLUDING ANY IMPLIED WARRANTY OR CONDITION OF TITLE, MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT, ARE HEREBY EXCLUDED TO THE MAXIMUM EXTENT PERMITTED BY LAW.\n\nInformation is believed to be accurate and reliable at the time it is furnished. However, NVIDIA Corporation assumes no responsibility for the consequences of use of such information or for any infringement of patents or other rights of third parties that may result from its use. No license is granted by implication or otherwise under any patent or patent rights of NVIDIA Corporation. Specifications mentioned in this publication are subject to change without notice. This publication supersedes and replaces all information previously supplied. NVIDIA Corporation products are not authorized for use as critical components in life support devices or systems without express written approval of NVIDIA Corporation.",
+                "title": "Terms of Use"
+            }
+        ],
+        "publisher": {
+            "category": "vendor",
+            "contact_details": "https://www.nvidia.com/security/report-vulnerability/",
+            "issuing_authority": "NVIDIA Product Security is responsible for vulnerability handling across all NVIDIA products and services.",
+            "name": "NVIDIA Product Security",
+            "namespace": "https://www.nvidia.com/security"
+        },
+        "title": "Security Bulletin: GPU Display Driver Update - December 2026",
+        "tracking": {
+            "current_release_date": "2026-12-07T00:00:00Z",
+            "generator": {
+                "date": "2026-12-07T00:00:00Z",
+                "engine": {
+                    "name": "NVIDIA PSIRT",
+                    "version": "2.0.0"
+                }
+            },
+            "id": "5950",
+            "initial_release_date": "2026-12-07T00:00:00Z",
+            "revision_history": [
+                {
+                    "date": "2026-12-07",
+                    "number": "1.0.0",
+                    "summary": "Initial Release"
+                }
+            ],
+            "status": "final",
+            "version": "1.0.0"
+        }
+    },
+    "product_tree": {
+        "branches": [
+            {
+                "branches": [
+                    {
+                        "branches": [
+                            {
+                                "category": "product_name",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "Guest driver",
+                                    "product_id": "linuxr580_vgpu_19_guest_driver",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "Guest driver",
+                                    "product_id": "linuxr595_vgpu_20_guest_driver",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "Guest driver",
+                                    "product_id": "linuxr620_vgpu_21_guest_driver",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                    "product_id": "linuxr580_nvidia_rtx_pro_rtx_quadro",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                    "product_id": "linuxr595_nvidia_rtx_pro_rtx_quadro",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                    "product_id": "linuxr620_nvidia_rtx_pro_rtx_quadro",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "Tesla",
+                                    "product_id": "linuxr580_tesla",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "Tesla",
+                                    "product_id": "linuxr595_tesla",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "Tesla",
+                                    "product_id": "linuxr620_tesla",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "product_family",
+                        "name": "NVIDIA Product Family"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "580.196.07(All versions prior to and including vGPU Software 19.7)",
+                                    "product_id": "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:580_196_07all_versions_prior_to_and_including_vgpu_software_19_7:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "580.196.11(Contact the NVIDIA PM team)",
+                                    "product_id": "linuxr580_vgpu_19_guest_driver_580_196_11contact_the_nvidia_pm_team",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:580_196_11contact_the_nvidia_pm_team:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "Linux(R580 vGPU 19)"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "595.112.13(Contact the NVIDIA PM team)",
+                                    "product_id": "linuxr595_vgpu_20_guest_driver_595_112_13contact_the_nvidia_pm_team",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:595_112_13contact_the_nvidia_pm_team:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "595.112.07(All versions prior to and including vGPU Software 20.3)",
+                                    "product_id": "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:595_112_07all_versions_prior_to_and_including_vgpu_software_20_3:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "Linux(R595 vGPU 20)"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "620.70.10(Contact the NVIDIA PM team)",
+                                    "product_id": "linuxr620_vgpu_21_guest_driver_620_70_10contact_the_nvidia_pm_team",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:620_70_10contact_the_nvidia_pm_team:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Guest driver",
+                                "product": {
+                                    "name": "620.70.06(All versions prior to and including vGPU Software 21.0)",
+                                    "product_id": "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:guest_driver:620_70_06all_versions_prior_to_and_including_vgpu_software_21_0:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "Linux(R620 vGPU 21)"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "580.196.11(Available December 7, 2026)",
+                                    "product_id": "linuxr580_nvidia_rtx_pro_rtx_quadro_580_196_11available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:580_196_11available_december_7_2026:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "R580(All driver versions prior to 580.196.11 )",
+                                    "product_id": "linuxr580_nvidia_rtx_pro_rtx_quadro_r580all_driver_versions_prior_to_580_196_11_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:r580all_driver_versions_prior_to_580_196_11_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "580.196.11(Available December 7, 2026)",
+                                    "product_id": "linuxr580_tesla_580_196_11available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:580_196_11available_december_7_2026:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "R580(All driver versions prior to 580.196.11)",
+                                    "product_id": "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:r580all_driver_versions_prior_to_580_196_11:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "Linux(R580)"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "595.112.13(Available December 7, 2026)",
+                                    "product_id": "linuxr595_nvidia_rtx_pro_rtx_quadro_595_112_13available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:595_112_13available_december_7_2026:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "R595(All driver versions prior to 595.112.13)",
+                                    "product_id": "linuxr595_nvidia_rtx_pro_rtx_quadro_r595all_driver_versions_prior_to_595_112_13",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:r595all_driver_versions_prior_to_595_112_13:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "595.112.13(Available December 7, 2026)",
+                                    "product_id": "linuxr595_tesla_595_112_13available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:595_112_13available_december_7_2026:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "R620(All driver versions prior to 595.112.13 )",
+                                    "product_id": "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:r620all_driver_versions_prior_to_595_112_13_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "Linux(R595)"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "R620(All driver versions prior to 620.73.04)",
+                                    "product_id": "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:r620all_driver_versions_prior_to_620_73_04:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
+                                "product": {
+                                    "name": "620.73.04(Available December 7, 2026)",
+                                    "product_id": "linuxr620_nvidia_rtx_pro_rtx_quadro_620_73_04available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:620_73_04available_december_7_2026:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "R620(All driver versions prior to 620.70.10)",
+                                    "product_id": "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:r620all_driver_versions_prior_to_620_70_10:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "620.70.10(Available December 7, 2026)",
+                                    "product_id": "linuxr620_tesla_620_70_10available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:620_70_10available_december_7_2026:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "Linux(R620)"
+                    }
+                ],
+                "category": "vendor",
+                "name": "NVIDIA"
+            }
+        ]
+    },
+    "vulnerabilities": [
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Eric Daniels, Modal"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-65152",
+            "cwe": {
+                "id": "CWE-863",
+                "name": "Incorrect Authorization"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA GPU Display Driver for Linux contains a vulnerability in its kernel-mode driver where a local,  unprivileged attacker with access to GPU  device  interfaces could exploit  incorrect authorization to  modify read-only memory  shared with the host. A  successful exploit may  lead  to code execution, denial of  service,  escalation of privileges, information  disclosure,  and data  tampering.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, escalation of privileges, data tampering, denial of service, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "7069889",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linuxr595_tesla_595_112_13available_december_7_2026",
+                    "linuxr620_vgpu_21_guest_driver_620_70_10contact_the_nvidia_pm_team",
+                    "linuxr595_nvidia_rtx_pro_rtx_quadro_595_112_13available_december_7_2026",
+                    "linuxr595_vgpu_20_guest_driver_595_112_13contact_the_nvidia_pm_team",
+                    "linuxr620_nvidia_rtx_pro_rtx_quadro_620_73_04available_december_7_2026",
+                    "linuxr620_tesla_620_70_10available_december_7_2026",
+                    "linuxr580_tesla_580_196_11available_december_7_2026",
+                    "linuxr580_nvidia_rtx_pro_rtx_quadro_580_196_11available_december_7_2026",
+                    "linuxr580_vgpu_19_guest_driver_580_196_11contact_the_nvidia_pm_team"
+                ],
+                "known_affected": [
+                    "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0",
+                    "linuxr595_nvidia_rtx_pro_rtx_quadro_r595all_driver_versions_prior_to_595_112_13",
+                    "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
+                    "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3",
+                    "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10",
+                    "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11",
+                    "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04",
+                    "linuxr580_nvidia_rtx_pro_rtx_quadro_r580all_driver_versions_prior_to_580_196_11_",
+                    "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65152"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-65152"
+                }
+            ],
+            "release_date": "2026-12-07T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 580.196.11(Contact the NVIDIA PM team).",
+                    "product_ids": [
+                        "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 595.112.13(Contact the NVIDIA PM team).",
+                    "product_ids": [
+                        "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 620.70.10(Contact the NVIDIA PM team).",
+                    "product_ids": [
+                        "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 580.196.11(Available December 7, 2026).",
+                    "product_ids": [
+                        "linuxr580_nvidia_rtx_pro_rtx_quadro_r580all_driver_versions_prior_to_580_196_11_"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 595.112.13(Available December 7, 2026).",
+                    "product_ids": [
+                        "linuxr595_nvidia_rtx_pro_rtx_quadro_r595all_driver_versions_prior_to_595_112_13"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 620.73.04(Available December 7, 2026).",
+                    "product_ids": [
+                        "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 580.196.11(Available December 7, 2026).",
+                    "product_ids": [
+                        "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 595.112.13(Available December 7, 2026).",
+                    "product_ids": [
+                        "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 620.70.10(Available December 7, 2026).",
+                    "product_ids": [
+                        "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 8.8,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0",
+                        "linuxr595_nvidia_rtx_pro_rtx_quadro_r595all_driver_versions_prior_to_595_112_13",
+                        "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
+                        "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3",
+                        "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10",
+                        "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11",
+                        "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04",
+                        "linuxr580_nvidia_rtx_pro_rtx_quadro_r580all_driver_versions_prior_to_580_196_11_",
+                        "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7"
+                    ]
+                }
+            ]
+        }
+    ]
+}

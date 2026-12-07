@@ -65,9 +65,9 @@
         },
         "title": "Security Bulletin: NVIDIA Jetson Xavier Series, Jetson Orin Series, Jetson Thor Series, and IGX Thor Devices - November 2026",
         "tracking": {
-            "current_release_date": "2026-11-24T00:00:00Z",
+            "current_release_date": "2026-12-04T00:00:00.000Z",
             "generator": {
-                "date": "2026-11-24T00:00:00Z",
+                "date": "2026-12-04T00:00:00.000Z",
                 "engine": {
                     "name": "NVIDIA PSIRT",
                     "version": "2.0.0"
@@ -80,10 +80,15 @@
                     "date": "2026-11-24",
                     "number": "1.0.0",
                     "summary": "Initial Release"
+                },
+                {
+                    "date": "2026-12-04T00:00:00.000Z",
+                    "number": "2.0.0",
+                    "summary": "Update acknowledgments for CVE-2026-65136, CVE-2026-65137"
                 }
             ],
             "status": "final",
-            "version": "1.0.0"
+            "version": "2.0.0"
         }
     },
     "product_tree": {
@@ -196,10 +201,10 @@
                                 "category": "product_version",
                                 "name": "Jetson Thor Series",
                                 "product": {
-                                    "name": "39.2.1 and later",
-                                    "product_id": "jetson_linux_jetson_thor_series_39_2_1_and_later",
+                                    "name": "39.2 and earlier",
+                                    "product_id": "jetson_linux_jetson_thor_series_39_2_and_earlier",
                                     "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:jetson_thor_series:39_2_1_and_later:*:*:*:*:*:*:*"
+                                        "cpe": "cpe:2.3:a:nvidia:jetson_thor_series:39_2_and_earlier:*:*:*:*:*:*:*"
                                     }
                                 }
                             },
@@ -207,10 +212,10 @@
                                 "category": "product_version",
                                 "name": "Jetson Thor Series",
                                 "product": {
-                                    "name": "39.2 and earlier",
-                                    "product_id": "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                                    "name": "39.2.1 and later",
+                                    "product_id": "jetson_linux_jetson_thor_series_39_2_1_and_later",
                                     "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:jetson_thor_series:39_2_and_earlier:*:*:*:*:*:*:*"
+                                        "cpe": "cpe:2.3:a:nvidia:jetson_thor_series:39_2_1_and_later:*:*:*:*:*:*:*"
                                     }
                                 }
                             },
@@ -240,17 +245,6 @@
                                 "category": "product_version",
                                 "name": "Jetson Orin Series(36)",
                                 "product": {
-                                    "name": "36.5.1 and earlier",
-                                    "product_id": "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
-                                    "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:jetson_orin_series36:36_5_1_and_earlier:*:*:*:*:*:*:*"
-                                    }
-                                }
-                            },
-                            {
-                                "category": "product_version",
-                                "name": "Jetson Orin Series(36)",
-                                "product": {
                                     "name": "36.5.2 and later",
                                     "product_id": "jetson_linux_jetson_orin_series36_36_5_2_and_later",
                                     "product_identification_helper": {
@@ -260,12 +254,12 @@
                             },
                             {
                                 "category": "product_version",
-                                "name": "Jetson Orin Series(39)",
+                                "name": "Jetson Orin Series(36)",
                                 "product": {
-                                    "name": "39.2.1 and later",
-                                    "product_id": "jetson_linux_jetson_orin_series39_39_2_1_and_later",
+                                    "name": "36.5.1 and earlier",
+                                    "product_id": "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
                                     "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:jetson_orin_series39:39_2_1_and_later:*:*:*:*:*:*:*"
+                                        "cpe": "cpe:2.3:a:nvidia:jetson_orin_series36:36_5_1_and_earlier:*:*:*:*:*:*:*"
                                     }
                                 }
                             },
@@ -277,6 +271,17 @@
                                     "product_id": "jetson_linux_jetson_orin_series39_39_2",
                                     "product_identification_helper": {
                                         "cpe": "cpe:2.3:a:nvidia:jetson_orin_series39:39_2:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Jetson Orin Series(39)",
+                                "product": {
+                                    "name": "39.2.1 and later",
+                                    "product_id": "jetson_linux_jetson_orin_series39_39_2_1_and_later",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:jetson_orin_series39:39_2_1_and_later:*:*:*:*:*:*:*"
                                     }
                                 }
                             },
@@ -349,8 +354,8 @@
                     "jetson_linux_jetson_thor_series_39_2_1_and_later"
                 ],
                 "known_affected": [
-                    "igx_os_igx_thor_igx_2_0",
-                    "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                    "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -399,8 +404,8 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "igx_os_igx_thor_igx_2_0",
-                        "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                        "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -409,7 +414,7 @@
             "acknowledgments": [
                 {
                     "names": [
-                        "Thomas Sermpinis"
+                        "Thomas Sermpinis (Tools For Humanity)"
                     ]
                 }
             ],
@@ -442,9 +447,9 @@
                     "jetson_linux_jetson_orin_series35_35_6_5_and_later"
                 ],
                 "known_affected": [
-                    "jetson_linux_jetson_orin_series39_39_2",
+                    "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
                     "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
-                    "jetson_linux_jetson_orin_series35_35_6_4_and_earlier"
+                    "jetson_linux_jetson_orin_series39_39_2"
                 ]
             },
             "references": [
@@ -500,9 +505,9 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "jetson_linux_jetson_orin_series39_39_2",
+                        "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
                         "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
-                        "jetson_linux_jetson_orin_series35_35_6_4_and_earlier"
+                        "jetson_linux_jetson_orin_series39_39_2"
                     ]
                 }
             ]
@@ -543,8 +548,8 @@
                     "jetson_linux_jetson_thor_series_39_2_1_and_later"
                 ],
                 "known_affected": [
-                    "igx_os_igx_thor_igx_2_0",
-                    "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                    "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -593,8 +598,8 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "igx_os_igx_thor_igx_2_0",
-                        "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                        "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -635,8 +640,8 @@
                     "jetson_linux_jetson_thor_series_39_2_1_and_later"
                 ],
                 "known_affected": [
-                    "igx_os_igx_thor_igx_2_0",
-                    "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                    "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -685,8 +690,8 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "igx_os_igx_thor_igx_2_0",
-                        "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                        "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -727,8 +732,8 @@
                     "jetson_linux_jetson_thor_series_39_2_1_and_later"
                 ],
                 "known_affected": [
-                    "igx_os_igx_thor_igx_2_0",
-                    "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                    "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -777,8 +782,8 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "igx_os_igx_thor_igx_2_0",
-                        "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                        "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -819,8 +824,8 @@
                     "jetson_linux_jetson_thor_series_39_2_1_and_later"
                 ],
                 "known_affected": [
-                    "igx_os_igx_thor_igx_2_0",
-                    "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                    "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -869,8 +874,8 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "igx_os_igx_thor_igx_2_0",
-                        "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                        "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -911,8 +916,8 @@
                     "jetson_linux_jetson_thor_series_39_2_1_and_later"
                 ],
                 "known_affected": [
-                    "igx_os_igx_thor_igx_2_0",
-                    "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                    "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -961,8 +966,8 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "igx_os_igx_thor_igx_2_0",
-                        "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                        "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -1003,8 +1008,8 @@
                     "jetson_linux_jetson_thor_series_39_2_1_and_later"
                 ],
                 "known_affected": [
-                    "igx_os_igx_thor_igx_2_0",
-                    "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                    "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -1053,8 +1058,8 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "igx_os_igx_thor_igx_2_0",
-                        "jetson_linux_jetson_thor_series_39_2_and_earlier"
+                        "jetson_linux_jetson_thor_series_39_2_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -1063,7 +1068,7 @@
             "acknowledgments": [
                 {
                     "names": [
-                        "Thomas Sermpinis"
+                        "Thomas Sermpinis (Tools For Humanity)"
                     ]
                 }
             ],
@@ -1091,18 +1096,18 @@
             ],
             "product_status": {
                 "fixed": [
-                    "jetson_linux_jetson_orin_series39_39_2_1_and_later",
                     "jetson_linux_jetson_thor_series_39_2_1_and_later",
                     "igx_os_igx_thor_igx_2_0_1",
-                    "jetson_linux_jetson_orin_series35_35_6_5_and_later",
-                    "jetson_linux_jetson_orin_series36_36_5_2_and_later"
+                    "jetson_linux_jetson_orin_series36_36_5_2_and_later",
+                    "jetson_linux_jetson_orin_series39_39_2_1_and_later",
+                    "jetson_linux_jetson_orin_series35_35_6_5_and_later"
                 ],
                 "known_affected": [
-                    "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
-                    "igx_os_igx_thor_igx_2_0",
                     "jetson_linux_jetson_orin_series39_39_2",
+                    "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
                     "jetson_linux_jetson_thor_series_39_2_and_earlier",
-                    "jetson_linux_jetson_orin_series36_36_5_1_and_earlier"
+                    "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
+                    "igx_os_igx_thor_igx_2_0"
                 ]
             },
             "references": [
@@ -1172,11 +1177,11 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
-                        "igx_os_igx_thor_igx_2_0",
                         "jetson_linux_jetson_orin_series39_39_2",
+                        "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
                         "jetson_linux_jetson_thor_series_39_2_and_earlier",
-                        "jetson_linux_jetson_orin_series36_36_5_1_and_earlier"
+                        "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
+                        "igx_os_igx_thor_igx_2_0"
                     ]
                 }
             ]
@@ -1213,18 +1218,18 @@
             ],
             "product_status": {
                 "fixed": [
-                    "jetson_linux_jetson_orin_series39_39_2_1_and_later",
                     "jetson_linux_jetson_thor_series_39_2_1_and_later",
                     "jetson_linux_jetson_xavier_series_35_6_5_and_later",
-                    "jetson_linux_jetson_orin_series35_35_6_5_and_later",
-                    "jetson_linux_jetson_orin_series36_36_5_2_and_later"
+                    "jetson_linux_jetson_orin_series36_36_5_2_and_later",
+                    "jetson_linux_jetson_orin_series39_39_2_1_and_later",
+                    "jetson_linux_jetson_orin_series35_35_6_5_and_later"
                 ],
                 "known_affected": [
-                    "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
-                    "jetson_linux_jetson_xavier_series_35_6_4_and_earlier",
                     "jetson_linux_jetson_orin_series39_39_2",
+                    "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
                     "jetson_linux_jetson_thor_series_39_2_and_earlier",
-                    "jetson_linux_jetson_orin_series36_36_5_1_and_earlier"
+                    "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
+                    "jetson_linux_jetson_xavier_series_35_6_4_and_earlier"
                 ]
             },
             "references": [
@@ -1294,11 +1299,11 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
-                        "jetson_linux_jetson_xavier_series_35_6_4_and_earlier",
                         "jetson_linux_jetson_orin_series39_39_2",
+                        "jetson_linux_jetson_orin_series36_36_5_1_and_earlier",
                         "jetson_linux_jetson_thor_series_39_2_and_earlier",
-                        "jetson_linux_jetson_orin_series36_36_5_1_and_earlier"
+                        "jetson_linux_jetson_orin_series35_35_6_4_and_earlier",
+                        "jetson_linux_jetson_xavier_series_35_6_4_and_earlier"
                     ]
                 }
             ]

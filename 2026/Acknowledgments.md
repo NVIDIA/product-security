@@ -58,6 +58,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | Dem0 | [CVE-2026-24255](5842/CVE-2026-24255.json) | [5842.json](5842/5842.json) | [5842.md](5842/5842.md) |
 | dippatel1994 | [CVE-2026-47471](5840/CVE-2026-47471.json) | [5840.json](5840/5840.json) | [5840.md](5840/5840.md) |
 | Eran Shimony Palo Alto Networks | [CVE-2026-65098](5872/CVE-2026-65098.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
+| Eric Daniels, Modal | [CVE-2026-65152](5950/CVE-2026-65152.json) | [5950.json](5950/5950.json) | [5950.md](5950/5950.md) |
 | ev1lkow | [CVE-2025-33234](5764/CVE-2025-33234.json) | [5764.json](5764/5764.json) | [5764.md](5764/5764.md) |
 | Facundo Fernandez | [CVE-2026-24229](5840/CVE-2026-24229.json) | [5840.json](5840/5840.json) | [5840.md](5840/5840.md) |
 |  | [CVE-2026-47475](5840/CVE-2026-47475.json) | [5840.json](5840/5840.json) | [5840.md](5840/5840.md) |
@@ -278,7 +279,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | Thomas Keefer (TKYN) | [CVE-2025-33237](5747/CVE-2025-33237.json) | [5747.json](5747/5747.json) | [5747.md](5747/5747.md) |
 | Thomas Keefer, Dan Aridor | [CVE-2026-24164](5808/CVE-2026-24164.json) | [5808.json](5808/5808.json) | [5808.md](5808/5808.md) |
 | Thomas Pitt | [CVE-2026-47557](5861/CVE-2026-47557.json) | [5861.json](5861/5861.json) | [5861.md](5861/5861.md) |
-| Thomas Sermpinis | [CVE-2026-65136](5894/CVE-2026-65136.json) | [5894.json](5894/5894.json) | [5894.md](5894/5894.md) |
+| Thomas Sermpinis (Tools For Humanity) | [CVE-2026-65136](5894/CVE-2026-65136.json) | [5894.json](5894/5894.json) | [5894.md](5894/5894.md) |
 |  | [CVE-2026-65137](5894/CVE-2026-65137.json) | [5894.json](5894/5894.json) | [5894.md](5894/5894.md) |
 | Tian Xia(Dem0), jianjun chen,Qi Wang(Eki) @Tsinghua University | [CVE-2026-65104](5881/CVE-2026-65104.json) | [5881.json](5881/5881.json) | [5881.md](5881/5881.md) |
 | Tian Yu from ADLab of VenusTech | [CVE-2026-24147](5816/CVE-2026-24147.json) | [5816.json](5816/5816.json) | [5816.md](5816/5816.md) |
