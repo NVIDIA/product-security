@@ -1,6 +1,6 @@
 # Table of Contents for bulletin 5861
 
- - Security Bulletin: GPU Display Driver – September 2026
+ - Security Bulletin: GPU Display Driver - September 2026
 
 | File Name | Description |
 |-----------|-------------|
