@@ -21,6 +21,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | Aryan Srivastava | [CVE-2026-24259](5840/CVE-2026-24259.json) | [5840.json](5840/5840.json) | [5840.md](5840/5840.md) |
 | Avi Lumelsky of Oligo Security | [CVE-2026-24231](5837/CVE-2026-24231.json) | [5837.json](5837/5837.json) | [5837.md](5837/5837.md) |
 | baseten | [CVE-2026-24205](5805/CVE-2026-24205.json) | [5805.json](5805/5805.json) | [5805.md](5805/5805.md) |
+| Ben Kereopa-Yorke | [CVE-2026-110341](5933/CVE-2026-110341.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
 | Binarly Research Team | [CVE-2026-24182](5821/CVE-2026-24182.json) | [5821.json](5821/5821.json) | [5821.md](5821/5821.md) |
 | BINARLY REsearch team | [CVE-2026-24262](5867/CVE-2026-24262.json) | [5867.json](5867/5867.json) | [5867.md](5867/5867.md) |
 |  | [CVE-2026-47626](5867/CVE-2026-47626.json) | [5867.json](5867/5867.json) | [5867.md](5867/5867.md) |
@@ -33,6 +34,7 @@ This file contains acknowledgments for security researchers and organizations wh
 |  | [CVE-2026-24217](5831/CVE-2026-24217.json) | [5831.json](5831/5831.json) | [5831.md](5831/5831.md) |
 |  | [CVE-2026-24216](5831/CVE-2026-24216.json) | [5831.json](5831/5831.json) | [5831.md](5831/5831.md) |
 | Christos Papakonstantinou | [CVE-2026-65087](5872/CVE-2026-65087.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
+|  | [CVE-2026-100984](5933/CVE-2026-100984.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
 | Colin McDonough of 50words.com | [CVE-2026-24222](5837/CVE-2026-24222.json) | [5837.json](5837/5837.json) | [5837.md](5837/5837.md) |
 |  | [CVE-2026-65151](5912/CVE-2026-65151.json) | [5912.json](5912/5912.json) | [5912.md](5912/5912.md) |
 | Colin McDonough of 50words.com, YJK(@YJK0805) of ZUSO ART working with TrendAI Zero Day Initiative | [CVE-2026-65145](5912/CVE-2026-65145.json) | [5912.json](5912/5912.json) | [5912.md](5912/5912.md) |
@@ -157,6 +159,13 @@ This file contains acknowledgments for security researchers and organizations wh
 |  | [CVE-2026-65082](5872/CVE-2026-65082.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
 |  | [CVE-2026-65084](5872/CVE-2026-65084.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
 |  | [CVE-2026-65088](5872/CVE-2026-65088.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
+|  | [CVE-2026-24203](5933/CVE-2026-24203.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
+|  | [CVE-2026-110350](5933/CVE-2026-110350.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
+|  | [CVE-2026-110346](5933/CVE-2026-110346.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
+|  | [CVE-2026-24202](5933/CVE-2026-24202.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
+|  | [CVE-2026-24161](5933/CVE-2026-24161.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
+|  | [CVE-2026-24211](5933/CVE-2026-24211.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
+|  | [CVE-2026-110347](5933/CVE-2026-110347.json) | [5933.json](5933/5933.json) | [5933.md](5933/5933.md) |
 | Markus Halvorsen, Elad Luz of Oasis Security | [CVE-2026-65105](5872/CVE-2026-65105.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
 | Markus Halvorsen, Muhammad Salman Shakeel | [CVE-2026-65097](5872/CVE-2026-65097.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
 | Martin Brodeur | [CVE-2026-47627](5865/CVE-2026-47627.json) | [5865.json](5865/5865.json) | [5865.md](5865/5865.md) |
@@ -171,6 +180,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | Mohamed Lemine Ahmed Jidou | [CVE-2026-65162](5889/CVE-2026-65162.json) | [5889.json](5889/5889.json) | [5889.md](5889/5889.md) |
 | Mohamed Lemine Ahmed Jidou (AegisSec) | [CVE-2026-65102](5886/CVE-2026-65102.json) | [5886.json](5886/5886.json) | [5886.md](5886/5886.md) |
 |  | [CVE-2026-67455](5914/CVE-2026-67455.json) | [5914.json](5914/5914.json) | [5914.md](5914/5914.md) |
+|  | [CVE-2026-24224](5934/CVE-2026-24224.json) | [5934.json](5934/5934.json) | [5934.md](5934/5934.md) |
 | Mohamed Lemine ahmed jidou (mauritaniacoder) | [CVE-2026-24208](5828/CVE-2026-24208.json) | [5828.json](5828/5828.json) | [5828.md](5828/5828.md) |
 | mohammed | [CVE-2025-33255](5805/CVE-2025-33255.json) | [5805.json](5805/5805.json) | [5805.md](5805/5805.md) |
 |  | [CVE-2026-24163](5805/CVE-2026-24163.json) | [5805.json](5805/5805.json) | [5805.md](5805/5805.md) |
@@ -306,7 +316,9 @@ This file contains acknowledgments for security researchers and organizations wh
 | YJK(@YJK0805) of ZUSO ART and Habibullo Izzatilloyev working with TrendAI Zero Day Initiative | [CVE-2026-100986](5928/CVE-2026-100986.json) | [5928.json](5928/5928.json) | [5928.md](5928/5928.md) |
 | YJK(@YJK0805) of ZUSO ART working with TrendAI Zero Day Initiative | [CVE-2026-24251](5841/CVE-2026-24251.json) | [5841.json](5841/5841.json) | [5841.md](5841/5841.md) |
 |  | [CVE-2026-100985](5928/CVE-2026-100985.json) | [5928.json](5928/5928.json) | [5928.md](5928/5928.md) |
+|  | [CVE-2026-24230](5936/CVE-2026-24230.json) | [5936.json](5936/5936.json) | [5936.md](5936/5936.md) |
 | yongzhi | [CVE-2026-65083](5872/CVE-2026-65083.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
+|  | [CVE-2026-24219](5937/CVE-2026-24219.json) | [5937.json](5937/5937.json) | [5937.md](5937/5937.md) |
 | Yongzhi Liu of Tencent Security (Yunding Lab) | [CVE-2025-33248](5769/CVE-2025-33248.json) | [5769.json](5769/5769.json) | [5769.md](5769/5769.md) |
 |  | [CVE-2026-24141](5798/CVE-2026-24141.json) | [5798.json](5798/5798.json) | [5798.md](5798/5798.md) |
 | Yoseop Kim | [CVE-2026-61754](5868/CVE-2026-61754.json) | [5868.json](5868/5868.json) | [5868.md](5868/5868.md) |

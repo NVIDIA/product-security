@@ -1,0 +1,1607 @@
+{
+    "document": {
+        "aggregate_severity": {
+            "namespace": "https://www.first.org/cvss/v3.1/specification-document#Qualitative-Severity-Rating-Scale",
+            "text": "HIGH"
+        },
+        "category": "csaf_security_advisory",
+        "csaf_version": "2.0",
+        "distribution": {
+            "text": "Copyright \u00a9 2026 NVIDIA Corporation. All rights reserved.",
+            "tlp": {
+                "label": "WHITE",
+                "url": "https://www.first.org/tlp/"
+            }
+        },
+        "lang": "en",
+        "notes": [
+            {
+                "category": "details",
+                "text": "1166120",
+                "title": "Product Information Delivery"
+            },
+            {
+                "category": "details",
+                "text": "TB-12268-022_v01",
+                "title": "Part Number"
+            },
+            {
+                "category": "details",
+                "text": "false",
+                "title": "Contains Firmware"
+            },
+            {
+                "category": "details",
+                "text": "NemoClaw:NemoClaw",
+                "title": "Product Team"
+            },
+            {
+                "category": "summary",
+                "text": "NVIDIA has released a software update for <a href=\"https://www.nvidia.com/en-us/ai/nemoclaw/\">NVIDIA\u00ae NemoClaw\u2122</a>.&nbsp;<div>To protect your system, download and install the latest version from the <a href=\"https://github.com/NVIDIA/NemoClaw\">NVIDIA/NemoClaw</a> GitHub repo.</div>",
+                "title": "Summary"
+            },
+            {
+                "category": "details",
+                "text": "NVIDIA has released a software update for <a href=\"https://www.nvidia.com/en-us/ai/nemoclaw/\">NVIDIA\u00ae NemoClaw\u2122</a>.&nbsp;<div>To protect your system, download and install the latest version from the <a href=\"https://github.com/NVIDIA/NemoClaw\">NVIDIA/NemoClaw</a> GitHub repo.</div>",
+                "title": "Security Update Notes"
+            },
+            {
+                "category": "details",
+                "text": "These issues were found externally.",
+                "title": "Bulletin Notes"
+            },
+            {
+                "category": "legal_disclaimer",
+                "text": "ALL NVIDIA INFORMATION, DESIGN SPECIFICATIONS, REFERENCE BOARDS, FILES, DRAWINGS, DIAGNOSTICS, LISTS, AND OTHER DOCUMENTS (TOGETHER AND SEPARATELY, \"MATERIALS\") ARE BEING PROVIDED \"AS IS.\" NVIDIA MAKES NO WARRANTIES, EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE WITH RESPECT TO THE MATERIALS, AND ALL EXPRESS OR IMPLIED CONDITIONS, REPRESENTATIONS AND WARRANTIES, INCLUDING ANY IMPLIED WARRANTY OR CONDITION OF TITLE, MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT, ARE HEREBY EXCLUDED TO THE MAXIMUM EXTENT PERMITTED BY LAW.\n\nInformation is believed to be accurate and reliable at the time it is furnished. However, NVIDIA Corporation assumes no responsibility for the consequences of use of such information or for any infringement of patents or other rights of third parties that may result from its use. No license is granted by implication or otherwise under any patent or patent rights of NVIDIA Corporation. Specifications mentioned in this publication are subject to change without notice. This publication supersedes and replaces all information previously supplied. NVIDIA Corporation products are not authorized for use as critical components in life support devices or systems without express written approval of NVIDIA Corporation.",
+                "title": "Terms of Use"
+            }
+        ],
+        "publisher": {
+            "category": "vendor",
+            "contact_details": "https://www.nvidia.com/security/report-vulnerability/",
+            "issuing_authority": "NVIDIA Product Security is responsible for vulnerability handling across all NVIDIA products and services.",
+            "name": "NVIDIA Product Security",
+            "namespace": "https://www.nvidia.com/security"
+        },
+        "title": "Security Bulletin: NVIDIA NemoClaw Security Update - December 2026",
+        "tracking": {
+            "current_release_date": "2026-12-08T00:00:00Z",
+            "generator": {
+                "date": "2026-12-08T00:00:00Z",
+                "engine": {
+                    "name": "NVIDIA PSIRT",
+                    "version": "2.0.0"
+                }
+            },
+            "id": "5933",
+            "initial_release_date": "2026-12-08T00:00:00Z",
+            "revision_history": [
+                {
+                    "date": "2026-12-08",
+                    "number": "1.0.0",
+                    "summary": "Initial Release"
+                }
+            ],
+            "status": "final",
+            "version": "1.0.0"
+        }
+    },
+    "product_tree": {
+        "branches": [
+            {
+                "branches": [
+                    {
+                        "branches": [
+                            {
+                                "category": "product_name",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "NemoClaw",
+                                    "product_id": "linux_nemoclaw",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "product_family",
+                        "name": "NVIDIA Product Family"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "Experimental manifest through v0.0.20.",
+                                    "product_id": "linux_nemoclaw_experimental_manifest_through_v0_0_20_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:experimental_manifest_through_v0_0_20_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "0-v0.0.10",
+                                    "product_id": "linux_nemoclaw_0v0_0_10",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:0v0_0_10:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "0-v0.0.3",
+                                    "product_id": "linux_nemoclaw_0v0_0_3",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:0v0_0_3:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "0-pre-0.0.1",
+                                    "product_id": "linux_nemoclaw_0pre0_0_1",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:0pre0_0_1:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "0-v0.0.2",
+                                    "product_id": "linux_nemoclaw_0v0_0_2",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:0v0_0_2:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.11",
+                                    "product_id": "linux_nemoclaw_v0_0_11",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_11:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.1",
+                                    "product_id": "linux_nemoclaw_v0_0_1",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_1:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.138",
+                                    "product_id": "linux_nemoclaw_v0_0_138",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_138:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.19",
+                                    "product_id": "linux_nemoclaw_v0_0_19",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_19:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "Through v0.0.20; regressed in v0.0.112\u2013v0.0.137.",
+                                    "product_id": "linux_nemoclaw_through_v0_0_20_regressed_in_v0_0_112v0_0_137_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:through_v0_0_20_regressed_in_v0_0_112v0_0_137_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "Through v0.0.17; regressed in v0.0.21\u2013v0.0.34.",
+                                    "product_id": "linux_nemoclaw_through_v0_0_17_regressed_in_v0_0_21v0_0_34_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:through_v0_0_17_regressed_in_v0_0_21v0_0_34_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.18\u2013v0.0.20",
+                                    "product_id": "linux_nemoclaw_v0_0_18v0_0_20",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_18v0_0_20:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.21",
+                                    "product_id": "linux_nemoclaw_v0_0_21",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_21:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "Through v0.0.15; mitigated but not fully fixed in v0.0.16\u2013v0.0.20.",
+                                    "product_id": "linux_nemoclaw_through_v0_0_15_mitigated_but_not_fully_fixed_in_v0_0_16v0_0_20_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:through_v0_0_15_mitigated_but_not_fully_fixed_in_v0_0_16v0_0_20_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.25",
+                                    "product_id": "linux_nemoclaw_v0_0_25",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_25:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.4",
+                                    "product_id": "linux_nemoclaw_v0_0_4",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_4:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "Affected or incompletely hardened through v0.0.18.",
+                                    "product_id": "linux_nemoclaw_affected_or_incompletely_hardened_through_v0_0_18_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:affected_or_incompletely_hardened_through_v0_0_18_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "v0.0.3",
+                                    "product_id": "linux_nemoclaw_v0_0_3",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:v0_0_3:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "0-v0.0.24",
+                                    "product_id": "linux_nemoclaw_0v0_0_24",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:0v0_0_24:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NemoClaw",
+                                "product": {
+                                    "name": "0-v0.0.18",
+                                    "product_id": "linux_nemoclaw_0v0_0_18",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nemoclaw:0v0_0_18:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "Linux"
+                    }
+                ],
+                "category": "vendor",
+                "name": "NVIDIA"
+            }
+        ]
+    },
+    "vulnerabilities": [
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Markus Halvorsen"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-24203",
+            "cwe": {
+                "id": "CWE-214",
+                "name": "Invocation of Process Using Visible Sensitive Information"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an invocation of process using visible sensitive information issue. A successful exploit of this vulnerability might lead to information disclosure.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6002750",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_4"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0v0_0_3"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24203"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-24203"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.4.",
+                    "product_ids": [
+                        "linux_nemoclaw_0v0_0_3"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "NONE",
+                        "baseScore": 5.5,
+                        "baseSeverity": "MEDIUM",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "NONE",
+                        "privilegesRequired": "LOW",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0v0_0_3"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Markus Halvorsen"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-110350",
+            "cwe": {
+                "id": "CWE-306",
+                "name": "Missing Authentication for Critical Function"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a missing authentication for critical functionality issue. A successful exploit of this vulnerability might lead to information disclosure and denial of service.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "denial of service, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6002780",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_18v0_0_20"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_through_v0_0_17_regressed_in_v0_0_21v0_0_34_"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110350"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110350"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.18\u2013v0.0.20.",
+                    "product_ids": [
+                        "linux_nemoclaw_through_v0_0_17_regressed_in_v0_0_21v0_0_34_"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "ADJACENT_NETWORK",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 7.1,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "LOW",
+                        "integrityImpact": "NONE",
+                        "privilegesRequired": "NONE",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_through_v0_0_17_regressed_in_v0_0_21v0_0_34_"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Markus Halvorsen"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-110346",
+            "cwe": {
+                "id": "CWE-494",
+                "name": "Download of Code Without Integrity Check"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, data tampering; information disclosure, and denial of service.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, escalation of privileges, data tampering, denial of service, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6002785",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_1"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0pre0_0_1"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110346"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110346"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.1.",
+                    "product_ids": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "HIGH",
+                        "attackVector": "NETWORK",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 7.5,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "NONE",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "REQUIRED",
+                        "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Markus Halvorsen"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-24202",
+            "cwe": {
+                "id": "CWE-1188",
+                "name": "Initialization of a Resource with an Insecure Default"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an initialization of a resource with insecure default issue. A successful exploit of this vulnerability might lead to information disclosure and data tampering.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "data tampering, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6002787",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_11"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0v0_0_10"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24202"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-24202"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.11.",
+                    "product_ids": [
+                        "linux_nemoclaw_0v0_0_10"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "NONE",
+                        "baseScore": 6.5,
+                        "baseSeverity": "MEDIUM",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "NONE",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0v0_0_10"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Markus Halvorsen"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-24161",
+            "cwe": {
+                "id": "CWE-377",
+                "name": "Insecure Temporary File"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an insecure temporary file issue. A successful exploit of this vulnerability might lead to code execution and escalation of privileges.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, escalation of privileges",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6002789",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_1"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0pre0_0_1"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24161"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-24161"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.1.",
+                    "product_ids": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "HIGH",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 6.7,
+                        "baseSeverity": "MEDIUM",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "REQUIRED",
+                        "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Markus Halvorsen"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-24211",
+            "cwe": {
+                "id": "CWE-377",
+                "name": "Insecure Temporary File"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an insecure temporary file issue. A successful exploit of this vulnerability might lead to information disclosure and data tampering.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "data tampering, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6002794",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_3"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0v0_0_2"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24211"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-24211"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.3.",
+                    "product_ids": [
+                        "linux_nemoclaw_0v0_0_2"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "HIGH",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "NONE",
+                        "baseScore": 5.0,
+                        "baseSeverity": "MEDIUM",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "LOW",
+                        "privilegesRequired": "LOW",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "REQUIRED",
+                        "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:L/A:N",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0v0_0_2"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Markus Halvorsen"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-110347",
+            "cwe": {
+                "id": "CWE-770",
+                "name": "Allocation of Resources Without Limits or Throttling"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an allocation of resources without limits or throttling issue. A successful exploit of this vulnerability might lead to denial of service.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "denial of service",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6002809",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_1"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0pre0_0_1"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110347"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110347"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.1.",
+                    "product_ids": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "NETWORK",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 7.5,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "NONE",
+                        "integrityImpact": "NONE",
+                        "privilegesRequired": "NONE",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Christos Papakonstantinou"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-100984",
+            "cwe": {
+                "id": "CWE-862",
+                "name": "Missing Authorization"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a missing authorization issue. A successful exploit of this vulnerability might lead to code execution, information disclosure, and denial of service.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, denial of service, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6007084",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_19"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_affected_or_incompletely_hardened_through_v0_0_18_"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100984"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-100984"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.19.",
+                    "product_ids": [
+                        "linux_nemoclaw_affected_or_incompletely_hardened_through_v0_0_18_"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "NETWORK",
+                        "availabilityImpact": "LOW",
+                        "baseScore": 8.6,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "LOW",
+                        "privilegesRequired": "NONE",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_affected_or_incompletely_hardened_through_v0_0_18_"
+                    ]
+                }
+            ]
+        },
+        {
+            "acknowledgments": [
+                {
+                    "names": [
+                        "Ben Kereopa-Yorke"
+                    ]
+                }
+            ],
+            "cve": "CVE-2026-110341",
+            "cwe": {
+                "id": "CWE-636",
+                "name": "Not Failing Securely ('Failing Open')"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause a not failing securely issue. A successful exploit of this vulnerability might lead to information disclosure, data tampering, and code execution.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, data tampering, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6014904",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_1"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0pre0_0_1"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110341"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110341"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.1.",
+                    "product_ids": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "NONE",
+                        "baseScore": 8.4,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0pre0_0_1"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-100964",
+            "cwe": {
+                "id": "CWE-250",
+                "name": "Execution with Unnecessary Privileges"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an execution with unnecessary privileges. A successful exploit of this vulnerability may lead to code execution, escalation of privileges, information disclosure and data tampering.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, escalation of privileges, data tampering, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6079228",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_21"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100964"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-100964"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.21.",
+                    "product_ids": [
+                        "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 8.8,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-100966",
+            "cwe": {
+                "id": "CWE-653",
+                "name": "Improper Isolation or Compartmentalization"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an improper isolation or compartmentalization issue . A successful exploit of this vulnerability may lead to code execution; escalation of privileges; information disclosure; and data tampering.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, escalation of privileges, data tampering, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6079230",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_21"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100966"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-100966"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.21.",
+                    "product_ids": [
+                        "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 8.8,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-110348",
+            "cwe": {
+                "id": "CWE-494",
+                "name": "Download of Code Without Integrity Check"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, data tampering, information disclosure, and denial of service.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, escalation of privileges, data tampering, denial of service, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6079231",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_21"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110348"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110348"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.21.",
+                    "product_ids": [
+                        "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "HIGH",
+                        "attackVector": "NETWORK",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 7.5,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "NONE",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "REQUIRED",
+                        "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_experimental_manifest_through_v0_0_20_"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-110343",
+            "cwe": {
+                "id": "CWE-1188",
+                "name": "Initialization of a Resource with an Insecure Default"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an initialization of a resource with insecure default issue. A successful exploit of this vulnerability might lead to information disclosure, data tampering, and code execution.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, data tampering, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6079233",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_21"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_through_v0_0_15_mitigated_but_not_fully_fixed_in_v0_0_16v0_0_20_"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110343"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110343"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.21.",
+                    "product_ids": [
+                        "linux_nemoclaw_through_v0_0_15_mitigated_but_not_fully_fixed_in_v0_0_16v0_0_20_"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "NONE",
+                        "baseScore": 8.4,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_through_v0_0_15_mitigated_but_not_fully_fixed_in_v0_0_16v0_0_20_"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-110349",
+            "cwe": {
+                "id": "CWE-494",
+                "name": "Download of Code Without Integrity Check"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, data tampering, information disclosure, and denial of service.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, escalation of privileges, data tampering, denial of service, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6079234",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_138"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_through_v0_0_20_regressed_in_v0_0_112v0_0_137_"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110349"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110349"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.138.",
+                    "product_ids": [
+                        "linux_nemoclaw_through_v0_0_20_regressed_in_v0_0_112v0_0_137_"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "HIGH",
+                        "attackVector": "NETWORK",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 7.5,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "NONE",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "REQUIRED",
+                        "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_through_v0_0_20_regressed_in_v0_0_112v0_0_137_"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-24223",
+            "cwe": {
+                "id": "CWE-552",
+                "name": "Files or Directories Accessible to External Parties"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NeMoClaw for Linux contains a vulnerability where a user may cause a files or directories accessible to external parties. A successful exploit of this vulnerability may lead to information disclosure.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6079242",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_19"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0v0_0_18"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24223"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-24223"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.19.",
+                    "product_ids": [
+                        "linux_nemoclaw_0v0_0_18"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "HIGH",
+                        "attackVector": "LOCAL",
+                        "availabilityImpact": "NONE",
+                        "baseScore": 2.5,
+                        "baseSeverity": "LOW",
+                        "confidentialityImpact": "LOW",
+                        "integrityImpact": "NONE",
+                        "privilegesRequired": "LOW",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0v0_0_18"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-110345",
+            "cwe": {
+                "id": "CWE-798",
+                "name": "Use of Hard-coded Credentials"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a use of hardcoded credentials issue. A successful exploit of this vulnerability might lead to information disclosure, data tampering, and code execution.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution, data tampering, information disclosure",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6079245",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "linux_nemoclaw_v0_0_25"
+                ],
+                "known_affected": [
+                    "linux_nemoclaw_0v0_0_24"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110345"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-110345"
+                }
+            ],
+            "release_date": "2026-12-08T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version v0.0.25.",
+                    "product_ids": [
+                        "linux_nemoclaw_0v0_0_24"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "NETWORK",
+                        "availabilityImpact": "NONE",
+                        "baseScore": 8.1,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "UNCHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "linux_nemoclaw_0v0_0_24"
+                    ]
+                }
+            ]
+        }
+    ]
+}
