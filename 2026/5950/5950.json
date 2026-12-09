@@ -70,9 +70,9 @@
         },
         "title": "Security Bulletin: GPU Display Driver Update - December 2026",
         "tracking": {
-            "current_release_date": "2026-12-07T00:00:00Z",
+            "current_release_date": "2026-12-09T00:00:00.000Z",
             "generator": {
-                "date": "2026-12-07T00:00:00Z",
+                "date": "2026-12-09T00:00:00.000Z",
                 "engine": {
                     "name": "NVIDIA PSIRT",
                     "version": "2.0.0"
@@ -85,10 +85,15 @@
                     "date": "2026-12-07",
                     "number": "1.0.0",
                     "summary": "Initial Release"
+                },
+                {
+                    "date": "2026-12-09T00:00:00.000Z",
+                    "number": "2.0.0",
+                    "summary": "Updated acknowledgements"
                 }
             ],
             "status": "final",
-            "version": "1.0.0"
+            "version": "2.0.0"
         }
     },
     "product_tree": {
@@ -290,17 +295,6 @@
                                 "category": "product_version",
                                 "name": "NVIDIA RTX PRO, RTX, Quadro",
                                 "product": {
-                                    "name": "580.196.11(Available December 7, 2026)",
-                                    "product_id": "linuxr580_nvidia_rtx_pro_rtx_quadro_580_196_11available_december_7_2026",
-                                    "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:580_196_11available_december_7_2026:*:*:*:*:*:*:*"
-                                    }
-                                }
-                            },
-                            {
-                                "category": "product_version",
-                                "name": "NVIDIA RTX PRO, RTX, Quadro",
-                                "product": {
                                     "name": "R580(All driver versions prior to 580.196.11 )",
                                     "product_id": "linuxr580_nvidia_rtx_pro_rtx_quadro_r580all_driver_versions_prior_to_580_196_11_",
                                     "product_identification_helper": {
@@ -310,12 +304,12 @@
                             },
                             {
                                 "category": "product_version",
-                                "name": "Tesla",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
                                 "product": {
                                     "name": "580.196.11(Available December 7, 2026)",
-                                    "product_id": "linuxr580_tesla_580_196_11available_december_7_2026",
+                                    "product_id": "linuxr580_nvidia_rtx_pro_rtx_quadro_580_196_11available_december_7_2026",
                                     "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:tesla:580_196_11available_december_7_2026:*:*:*:*:*:*:*"
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:580_196_11available_december_7_2026:*:*:*:*:*:*:*"
                                     }
                                 }
                             },
@@ -329,6 +323,17 @@
                                         "cpe": "cpe:2.3:a:nvidia:tesla:r580all_driver_versions_prior_to_580_196_11:*:*:*:*:*:*:*"
                                     }
                                 }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "580.196.11(Available December 7, 2026)",
+                                    "product_id": "linuxr580_tesla_580_196_11available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:580_196_11available_december_7_2026:*:*:*:*:*:*:*"
+                                    }
+                                }
                             }
                         ],
                         "category": "architecture",
@@ -336,17 +341,6 @@
                     },
                     {
                         "branches": [
-                            {
-                                "category": "product_version",
-                                "name": "NVIDIA RTX PRO, RTX, Quadro",
-                                "product": {
-                                    "name": "595.112.13(Available December 7, 2026)",
-                                    "product_id": "linuxr595_nvidia_rtx_pro_rtx_quadro_595_112_13available_december_7_2026",
-                                    "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:595_112_13available_december_7_2026:*:*:*:*:*:*:*"
-                                    }
-                                }
-                            },
                             {
                                 "category": "product_version",
                                 "name": "NVIDIA RTX PRO, RTX, Quadro",
@@ -360,12 +354,12 @@
                             },
                             {
                                 "category": "product_version",
-                                "name": "Tesla",
+                                "name": "NVIDIA RTX PRO, RTX, Quadro",
                                 "product": {
                                     "name": "595.112.13(Available December 7, 2026)",
-                                    "product_id": "linuxr595_tesla_595_112_13available_december_7_2026",
+                                    "product_id": "linuxr595_nvidia_rtx_pro_rtx_quadro_595_112_13available_december_7_2026",
                                     "product_identification_helper": {
-                                        "cpe": "cpe:2.3:a:nvidia:tesla:595_112_13available_december_7_2026:*:*:*:*:*:*:*"
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_rtx_pro_rtx_quadro:595_112_13available_december_7_2026:*:*:*:*:*:*:*"
                                     }
                                 }
                             },
@@ -377,6 +371,17 @@
                                     "product_id": "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
                                     "product_identification_helper": {
                                         "cpe": "cpe:2.3:a:nvidia:tesla:r620all_driver_versions_prior_to_595_112_13_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "Tesla",
+                                "product": {
+                                    "name": "595.112.13(Available December 7, 2026)",
+                                    "product_id": "linuxr595_tesla_595_112_13available_december_7_2026",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:tesla:595_112_13available_december_7_2026:*:*:*:*:*:*:*"
                                     }
                                 }
                             }
@@ -445,7 +450,7 @@
             "acknowledgments": [
                 {
                     "names": [
-                        "Eric Daniels, Modal"
+                        "Eric Daniels (Modal), Hugging Face"
                     ]
                 }
             ],
@@ -473,26 +478,26 @@
             ],
             "product_status": {
                 "fixed": [
-                    "linuxr595_tesla_595_112_13available_december_7_2026",
-                    "linuxr620_vgpu_21_guest_driver_620_70_10contact_the_nvidia_pm_team",
-                    "linuxr595_nvidia_rtx_pro_rtx_quadro_595_112_13available_december_7_2026",
-                    "linuxr595_vgpu_20_guest_driver_595_112_13contact_the_nvidia_pm_team",
                     "linuxr620_nvidia_rtx_pro_rtx_quadro_620_73_04available_december_7_2026",
-                    "linuxr620_tesla_620_70_10available_december_7_2026",
-                    "linuxr580_tesla_580_196_11available_december_7_2026",
+                    "linuxr595_nvidia_rtx_pro_rtx_quadro_595_112_13available_december_7_2026",
                     "linuxr580_nvidia_rtx_pro_rtx_quadro_580_196_11available_december_7_2026",
-                    "linuxr580_vgpu_19_guest_driver_580_196_11contact_the_nvidia_pm_team"
+                    "linuxr620_tesla_620_70_10available_december_7_2026",
+                    "linuxr595_vgpu_20_guest_driver_595_112_13contact_the_nvidia_pm_team",
+                    "linuxr580_vgpu_19_guest_driver_580_196_11contact_the_nvidia_pm_team",
+                    "linuxr580_tesla_580_196_11available_december_7_2026",
+                    "linuxr595_tesla_595_112_13available_december_7_2026",
+                    "linuxr620_vgpu_21_guest_driver_620_70_10contact_the_nvidia_pm_team"
                 ],
                 "known_affected": [
-                    "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0",
                     "linuxr595_nvidia_rtx_pro_rtx_quadro_r595all_driver_versions_prior_to_595_112_13",
-                    "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
-                    "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3",
-                    "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10",
-                    "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11",
-                    "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04",
                     "linuxr580_nvidia_rtx_pro_rtx_quadro_r580all_driver_versions_prior_to_580_196_11_",
-                    "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7"
+                    "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3",
+                    "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0",
+                    "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11",
+                    "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
+                    "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10",
+                    "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7",
+                    "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04"
                 ]
             },
             "references": [
@@ -590,15 +595,15 @@
                         "version": "3.1"
                     },
                     "products": [
-                        "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0",
                         "linuxr595_nvidia_rtx_pro_rtx_quadro_r595all_driver_versions_prior_to_595_112_13",
-                        "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
-                        "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3",
-                        "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10",
-                        "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11",
-                        "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04",
                         "linuxr580_nvidia_rtx_pro_rtx_quadro_r580all_driver_versions_prior_to_580_196_11_",
-                        "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7"
+                        "linuxr595_vgpu_20_guest_driver_595_112_07all_versions_prior_to_and_including_vgpu_software_20_3",
+                        "linuxr620_vgpu_21_guest_driver_620_70_06all_versions_prior_to_and_including_vgpu_software_21_0",
+                        "linuxr580_tesla_r580all_driver_versions_prior_to_580_196_11",
+                        "linuxr595_tesla_r620all_driver_versions_prior_to_595_112_13_",
+                        "linuxr620_tesla_r620all_driver_versions_prior_to_620_70_10",
+                        "linuxr580_vgpu_19_guest_driver_580_196_07all_versions_prior_to_and_including_vgpu_software_19_7",
+                        "linuxr620_nvidia_rtx_pro_rtx_quadro_r620all_driver_versions_prior_to_620_73_04"
                     ]
                 }
             ]

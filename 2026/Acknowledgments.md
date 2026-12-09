@@ -62,7 +62,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | Dem0 | [CVE-2026-24255](5842/CVE-2026-24255.json) | [5842.json](5842/5842.json) | [5842.md](5842/5842.md) |
 | dippatel1994 | [CVE-2026-47471](5840/CVE-2026-47471.json) | [5840.json](5840/5840.json) | [5840.md](5840/5840.md) |
 | Eran Shimony Palo Alto Networks | [CVE-2026-65098](5872/CVE-2026-65098.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
-| Eric Daniels, Modal | [CVE-2026-65152](5950/CVE-2026-65152.json) | [5950.json](5950/5950.json) | [5950.md](5950/5950.md) |
+| Eric Daniels (Modal), Hugging Face | [CVE-2026-65152](5950/CVE-2026-65152.json) | [5950.json](5950/5950.json) | [5950.md](5950/5950.md) |
 | ev1lkow | [CVE-2025-33234](5764/CVE-2025-33234.json) | [5764.json](5764/5764.json) | [5764.md](5764/5764.md) |
 | Facundo Fernandez | [CVE-2026-24229](5840/CVE-2026-24229.json) | [5840.json](5840/5840.json) | [5840.md](5840/5840.md) |
 |  | [CVE-2026-47475](5840/CVE-2026-47475.json) | [5840.json](5840/5840.json) | [5840.md](5840/5840.md) |
