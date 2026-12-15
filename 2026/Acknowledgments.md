@@ -92,6 +92,7 @@ This file contains acknowledgments for security researchers and organizations wh
 |  | [CVE-2026-65121](5879/CVE-2026-65121.json) | [5879.json](5879/5879.json) | [5879.md](5879/5879.md) |
 | Faisal Tameesh, Ji'an Zhou | [CVE-2026-24253](5842/CVE-2026-24253.json) | [5842.json](5842/5842.json) | [5842.md](5842/5842.md) |
 | finder16 | [CVE-2026-24156](5811/CVE-2026-24156.json) | [5811.json](5811/5811.json) | [5811.md](5811/5811.md) |
+| Flydragon @ TRAPA Security working with TrendAI Zero Day Initiative | [CVE-2026-133313](5948/CVE-2026-133313.json) | [5948.json](5948/5948.json) | [5948.md](5948/5948.md) |
 | George Chen, Rocco Calvi (@TecR0c) with TecSecurity working with TrendAI Zero Day Initiative, Facundo Fernandez | [CVE-2026-65161](5889/CVE-2026-65161.json) | [5889.json](5889/5889.json) | [5889.md](5889/5889.md) |
 | Habibullo Izzatilloyev | [CVE-2026-65149](5900/CVE-2026-65149.json) | [5900.json](5900/5900.json) | [5900.md](5900/5900.md) |
 |  | [CVE-2026-65150](5900/CVE-2026-65150.json) | [5900.json](5900/5900.json) | [5900.md](5900/5900.md) |
@@ -112,6 +113,8 @@ This file contains acknowledgments for security researchers and organizations wh
 | Jaeyeong Lee, Xin Guo and Lei Lu and YJK(@YJK0805) of ZUSO ART working with TrendAI Zero Day Initiative | [CVE-2026-24250](5841/CVE-2026-24250.json) | [5841.json](5841/5841.json) | [5841.md](5841/5841.md) |
 | Jakub Ciolek | [CVE-2026-100976](5929/CVE-2026-100976.json) | [5929.json](5929/5929.json) | [5929.md](5929/5929.md) |
 | James Kennedy | [CVE-2026-24212](5830/CVE-2026-24212.json) | [5830.json](5830/5830.json) | [5830.md](5830/5830.md) |
+|  | [CVE-2026-24256](5939/CVE-2026-24256.json) | [5939.json](5939/5939.json) | [5939.md](5939/5939.md) |
+|  | [CVE-2026-67464](5939/CVE-2026-67464.json) | [5939.json](5939/5939.json) | [5939.md](5939/5939.md) |
 | Javohir Abduxalilov (JavaSec.uz member of TuranSec) | [CVE-2025-33233](5761/CVE-2025-33233.json) | [5761.json](5761/5761.json) | [5761.md](5761/5761.md) |
 | Javohir Abduxalilov (JavaSec.uz) working with TrendAI Zero Day Initiative | [CVE-2026-100961](5932/CVE-2026-100961.json) | [5932.json](5932/5932.json) | [5932.md](5932/5932.md) |
 | Javohir Abduxalilov working with Trend Micro Zero Day Initiative | [CVE-2026-24162](5838/CVE-2026-24162.json) | [5838.json](5838/5838.json) | [5838.md](5838/5838.md) |
@@ -170,6 +173,8 @@ This file contains acknowledgments for security researchers and organizations wh
 | Markus Halvorsen, Muhammad Salman Shakeel | [CVE-2026-65097](5872/CVE-2026-65097.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
 | Martin Brodeur | [CVE-2026-47627](5865/CVE-2026-47627.json) | [5865.json](5865/5865.json) | [5865.md](5865/5865.md) |
 | Mat Powell of TrendAI of TrendAI Zero Day Initiative | [CVE-2026-65103](5889/CVE-2026-65103.json) | [5889.json](5889/5889.json) | [5889.md](5889/5889.md) |
+| Mat Powell of TrendAI Zero Day Initiative | [CVE-2026-133314](5949/CVE-2026-133314.json) | [5949.json](5949/5949.json) | [5949.md](5949/5949.md) |
+|  | [CVE-2026-133315](5949/CVE-2026-133315.json) | [5949.json](5949/5949.json) | [5949.md](5949/5949.md) |
 | Matvej | [CVE-2026-47505](5861/CVE-2026-47505.json) | [5861.json](5861/5861.json) | [5861.md](5861/5861.md) |
 |  | [CVE-2026-47506](5861/CVE-2026-47506.json) | [5861.json](5861/5861.json) | [5861.md](5861/5861.md) |
 |  | [CVE-2026-47549](5861/CVE-2026-47549.json) | [5861.json](5861/5861.json) | [5861.md](5861/5861.md) |
@@ -241,6 +246,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | Ozgur Ogul Koca | [CVE-2026-24148](5797/CVE-2026-24148.json) | [5797.json](5797/5797.json) | [5797.md](5797/5797.md) |
 | Parker Cowan | [CVE-2026-47477](5853/CVE-2026-47477.json) | [5853.json](5853/5853.json) | [5853.md](5853/5853.md) |
 |  | [CVE-2026-47482](5853/CVE-2026-47482.json) | [5853.json](5853/5853.json) | [5853.md](5853/5853.md) |
+| puffert | [CVE-2026-47446](5948/CVE-2026-47446.json) | [5948.json](5948/5948.json) | [5948.md](5948/5948.md) |
 | pumpkin_chang | [CVE-2026-47558](5861/CVE-2026-47558.json) | [5861.json](5861/5861.json) | [5861.md](5861/5861.md) |
 | pwni | [CVE-2025-33206](5738/CVE-2025-33206.json) | [5738.json](5738/5738.json) | [5738.md](5738/5738.md) |
 |  | [CVE-2025-33228](5755/CVE-2025-33228.json) | [5755.json](5755/5755.json) | [5755.md](5755/5755.md) |
@@ -317,6 +323,7 @@ This file contains acknowledgments for security researchers and organizations wh
 | YJK(@YJK0805) of ZUSO ART working with TrendAI Zero Day Initiative | [CVE-2026-24251](5841/CVE-2026-24251.json) | [5841.json](5841/5841.json) | [5841.md](5841/5841.md) |
 |  | [CVE-2026-100985](5928/CVE-2026-100985.json) | [5928.json](5928/5928.json) | [5928.md](5928/5928.md) |
 |  | [CVE-2026-24230](5936/CVE-2026-24230.json) | [5936.json](5936/5936.json) | [5936.md](5936/5936.md) |
+|  | [CVE-2026-147768](5945/CVE-2026-147768.json) | [5945.json](5945/5945.json) | [5945.md](5945/5945.md) |
 | yongzhi | [CVE-2026-65083](5872/CVE-2026-65083.json) | [5872.json](5872/5872.json) | [5872.md](5872/5872.md) |
 |  | [CVE-2026-24219](5937/CVE-2026-24219.json) | [5937.json](5937/5937.json) | [5937.md](5937/5937.md) |
 | Yongzhi Liu of Tencent Security (Yunding Lab) | [CVE-2025-33248](5769/CVE-2025-33248.json) | [5769.json](5769/5769.json) | [5769.md](5769/5769.md) |
