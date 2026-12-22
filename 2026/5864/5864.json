@@ -1,0 +1,695 @@
+{
+    "document": {
+        "aggregate_severity": {
+            "namespace": "https://www.first.org/cvss/v3.1/specification-document#Qualitative-Severity-Rating-Scale",
+            "text": "CRITICAL"
+        },
+        "category": "csaf_security_advisory",
+        "csaf_version": "2.0",
+        "distribution": {
+            "text": "Copyright \u00a9 2026 NVIDIA Corporation. All rights reserved.",
+            "tlp": {
+                "label": "WHITE",
+                "url": "https://www.first.org/tlp/"
+            }
+        },
+        "lang": "en",
+        "notes": [
+            {
+                "category": "details",
+                "text": "1158743",
+                "title": "Product Information Delivery"
+            },
+            {
+                "category": "details",
+                "text": "TB-11307-015_v01",
+                "title": "Part Number"
+            },
+            {
+                "category": "details",
+                "text": "false",
+                "title": "Contains Firmware"
+            },
+            {
+                "category": "details",
+                "text": "NBU:NBU",
+                "title": "Product Team"
+            },
+            {
+                "category": "summary",
+                "text": "NVIDIA has released a software update for NVIDIA\u00ae Unified Fabric Manager (UFM).<div>To protect your system, update NVIDIA UFM Enterprise from the <a href=\"https://www.nvidia.com/en-us/networking/infiniband/ufm/\">UFM NVIDIA Application Hub</a>.</div>",
+                "title": "Summary"
+            },
+            {
+                "category": "details",
+                "text": "NVIDIA has released a software update for NVIDIA\u00ae Unified Fabric Manager (UFM).<div>To protect your system, update NVIDIA UFM Enterprise from the <a href=\"https://www.nvidia.com/en-us/networking/infiniband/ufm/\">UFM NVIDIA Application Hub</a>.</div>",
+                "title": "Security Update Notes"
+            },
+            {
+                "category": "details",
+                "text": "If you do not use SHARP, you can disable it with the following configuration change:<div><ul><li>Edit the file gv.cfg.</li><li>Set the parameter sharp_enabled to false.</li><li>Restart NVIDIA UFM</li></ul></div>",
+                "title": "Mitigation Notes"
+            },
+            {
+                "category": "details",
+                "text": "These issues were found internally.<div>In NVIDIA UFM Enterprise versions prior to LTS November 2025, SHARP_AM is disabled by default.</div>",
+                "title": "Bulletin Notes"
+            },
+            {
+                "category": "legal_disclaimer",
+                "text": "ALL NVIDIA INFORMATION, DESIGN SPECIFICATIONS, REFERENCE BOARDS, FILES, DRAWINGS, DIAGNOSTICS, LISTS, AND OTHER DOCUMENTS (TOGETHER AND SEPARATELY, \"MATERIALS\") ARE BEING PROVIDED \"AS IS.\" NVIDIA MAKES NO WARRANTIES, EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE WITH RESPECT TO THE MATERIALS, AND ALL EXPRESS OR IMPLIED CONDITIONS, REPRESENTATIONS AND WARRANTIES, INCLUDING ANY IMPLIED WARRANTY OR CONDITION OF TITLE, MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT, ARE HEREBY EXCLUDED TO THE MAXIMUM EXTENT PERMITTED BY LAW.\n\nInformation is believed to be accurate and reliable at the time it is furnished. However, NVIDIA Corporation assumes no responsibility for the consequences of use of such information or for any infringement of patents or other rights of third parties that may result from its use. No license is granted by implication or otherwise under any patent or patent rights of NVIDIA Corporation. Specifications mentioned in this publication are subject to change without notice. This publication supersedes and replaces all information previously supplied. NVIDIA Corporation products are not authorized for use as critical components in life support devices or systems without express written approval of NVIDIA Corporation.",
+                "title": "Terms of Use"
+            },
+            {
+                "category": "details",
+                "text": "Patch Availability:<div><ul><li><b>GA - June 3, 2026&nbsp;</b></li><li><b>LTS 2025 U3 - By Mid July, 2026</b></li></ul></div><div>Security Bulletin Disclosure and Embargo End Date: December 22, 2026</div>",
+                "title": "Embargo Dates"
+            }
+        ],
+        "publisher": {
+            "category": "vendor",
+            "contact_details": "https://www.nvidia.com/security/report-vulnerability/",
+            "issuing_authority": "NVIDIA Product Security is responsible for vulnerability handling across all NVIDIA products and services.",
+            "name": "NVIDIA Product Security",
+            "namespace": "https://www.nvidia.com/security"
+        },
+        "title": "Security Bulletin: -  NVIDIA Unified Fabric Manager - December 2026",
+        "tracking": {
+            "current_release_date": "2026-12-22T00:00:00Z",
+            "generator": {
+                "date": "2026-12-18T21:46:03.370648Z",
+                "engine": {
+                    "name": "NVIDIA PSIRT",
+                    "version": "2.0.0"
+                }
+            },
+            "id": "5864",
+            "initial_release_date": "2026-12-22T00:00:00Z",
+            "revision_history": [
+                {
+                    "date": "2026-12-22T00:00:00Z",
+                    "number": "1.0.0",
+                    "summary": "Initial Release"
+                }
+            ],
+            "status": "interim",
+            "version": "1.0.0"
+        }
+    },
+    "product_tree": {
+        "branches": [
+            {
+                "branches": [
+                    {
+                        "branches": [
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - GA",
+                                    "product_id": "ufm_enterprise_nvidia_ufm_enterprise__ga",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - GA",
+                                    "product_id": "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - GA",
+                                    "product_id": "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - LTS 2023",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - LTS 2023",
+                                    "product_id": "all_platforms_nvidia_ufm_enterprise__lts_2023",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2023:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - LTS 2024",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - LTS 2024",
+                                    "product_id": "all_platforms_nvidia_ufm_enterprise__lts_2024",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2024:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                    "product_id": "ufm_enterprise_nvidia_ufm_enterprise__lts_2025",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                    "product_id": "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_name",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                    "product_id": "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:*:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "product_family",
+                        "name": "NVIDIA Product Family"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "0 to 6.25.0",
+                                    "product_id": "ufm_enterprise_nvidia_ufm_enterprise__ga_0_to_6_25_0",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:0_to_6_25_0:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "6.25.1",
+                                    "product_id": "ufm_enterprise_nvidia_ufm_enterprise__ga_6_25_1",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:6_25_1:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "6.23.30",
+                                    "product_id": "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_6_23_30",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:6_23_30:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "0 to 6.23.29",
+                                    "product_id": "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_0_to_6_23_29",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:0_to_6_23_29:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "UFM Enterprise"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "1.16.1",
+                                    "product_id": "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_1_16_1",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:1_16_1:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "0 to 1.16.0",
+                                    "product_id": "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_1_16_0",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:0_to_1_16_0:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "1.14.30",
+                                    "product_id": "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_1_14_30",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:1_14_30:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "0 to 1.14.29",
+                                    "product_id": "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_1_14_29",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:0_to_1_14_29:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "UFM Enterprise appliance"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "2.5.1",
+                                    "product_id": "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_2_5_1",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:2_5_1:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - GA",
+                                "product": {
+                                    "name": "0 to 2.5.0",
+                                    "product_id": "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_2_5_0",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__ga:0_to_2_5_0:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "0 to 2.3.29",
+                                    "product_id": "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_2_3_29",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:0_to_2_3_29:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2025",
+                                "product": {
+                                    "name": "2.3.30",
+                                    "product_id": "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_2_3_30",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2025:2_3_30:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "UFM XDR Enterprise appliance"
+                    },
+                    {
+                        "branches": [
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2023",
+                                "product": {
+                                    "name": "All versions, only if SHARP was explicitly enabled",
+                                    "product_id": "all_platforms_nvidia_ufm_enterprise__lts_2023_all_versions_only_if_sharp_was_explicitly_enabled",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2023:all_versions_only_if_sharp_was_explicitly_enabled:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2023",
+                                "product": {
+                                    "name": "No LTS update version will be available-use LTS-2025 versions if applicable.",
+                                    "product_id": "all_platforms_nvidia_ufm_enterprise__lts_2023_no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2023:no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2024",
+                                "product": {
+                                    "name": "All versions, only if SHARP was explicitly enabled",
+                                    "product_id": "all_platforms_nvidia_ufm_enterprise__lts_2024_all_versions_only_if_sharp_was_explicitly_enabled",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2024:all_versions_only_if_sharp_was_explicitly_enabled:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            },
+                            {
+                                "category": "product_version",
+                                "name": "NVIDIA UFM Enterprise - LTS 2024",
+                                "product": {
+                                    "name": "No LTS update version will be available-use LTS-2025 versions if applicable.",
+                                    "product_id": "all_platforms_nvidia_ufm_enterprise__lts_2024_no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_",
+                                    "product_identification_helper": {
+                                        "cpe": "cpe:2.3:a:nvidia:nvidia_ufm_enterprise__lts_2024:no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_:*:*:*:*:*:*:*"
+                                    }
+                                }
+                            }
+                        ],
+                        "category": "architecture",
+                        "name": "All platforms"
+                    }
+                ],
+                "category": "vendor",
+                "name": "NVIDIA"
+            }
+        ]
+    },
+    "vulnerabilities": [
+        {
+            "cve": "CVE-2026-47607",
+            "cwe": {
+                "id": "CWE-121",
+                "name": "Stack-based Buffer Overflow"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause a stack-based buffer overflow by sending crafted messages. A successful exploit of this vulnerability might lead to code execution.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "code execution",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6360954",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "all_platforms_nvidia_ufm_enterprise__lts_2023_no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_",
+                    "all_platforms_nvidia_ufm_enterprise__lts_2024_no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_",
+                    "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_6_23_30",
+                    "ufm_enterprise_nvidia_ufm_enterprise__ga_6_25_1",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_2_5_1",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_2_3_30",
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_1_14_30",
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_1_16_1"
+                ],
+                "known_affected": [
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_1_14_29",
+                    "ufm_enterprise_nvidia_ufm_enterprise__ga_0_to_6_25_0",
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_1_16_0",
+                    "all_platforms_nvidia_ufm_enterprise__lts_2024_all_versions_only_if_sharp_was_explicitly_enabled",
+                    "all_platforms_nvidia_ufm_enterprise__lts_2023_all_versions_only_if_sharp_was_explicitly_enabled",
+                    "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_0_to_6_23_29",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_2_5_0",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_2_3_29"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47607"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-47607"
+                }
+            ],
+            "release_date": "2026-12-22T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 6.25.1.",
+                    "product_ids": [
+                        "ufm_enterprise_nvidia_ufm_enterprise__ga_0_to_6_25_0"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 1.16.1.",
+                    "product_ids": [
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_1_16_0"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 2.5.1.",
+                    "product_ids": [
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_2_5_0"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version No LTS update version will be available-use LTS-2025 versions if applicable..",
+                    "product_ids": [
+                        "all_platforms_nvidia_ufm_enterprise__lts_2023_all_versions_only_if_sharp_was_explicitly_enabled"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version No LTS update version will be available-use LTS-2025 versions if applicable..",
+                    "product_ids": [
+                        "all_platforms_nvidia_ufm_enterprise__lts_2024_all_versions_only_if_sharp_was_explicitly_enabled"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 6.23.30.",
+                    "product_ids": [
+                        "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_0_to_6_23_29"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 1.14.30.",
+                    "product_ids": [
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_1_14_29"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 2.3.30.",
+                    "product_ids": [
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_2_3_29"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "LOW",
+                        "attackVector": "ADJACENT_NETWORK",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 9.0,
+                        "baseSeverity": "CRITICAL",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_1_14_29",
+                        "ufm_enterprise_nvidia_ufm_enterprise__ga_0_to_6_25_0",
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_1_16_0",
+                        "all_platforms_nvidia_ufm_enterprise__lts_2024_all_versions_only_if_sharp_was_explicitly_enabled",
+                        "all_platforms_nvidia_ufm_enterprise__lts_2023_all_versions_only_if_sharp_was_explicitly_enabled",
+                        "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_0_to_6_23_29",
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_2_5_0",
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_2_3_29"
+                    ]
+                }
+            ]
+        },
+        {
+            "cve": "CVE-2026-47608",
+            "cwe": {
+                "id": "CWE-122",
+                "name": "Heap-based Buffer Overflow"
+            },
+            "notes": [
+                {
+                    "category": "summary",
+                    "text": "NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause memory corruption by sending crafted messages. A successful exploit of this vulnerability might lead to data tampering and code execution.",
+                    "title": "Vulnerability description"
+                },
+                {
+                    "category": "details",
+                    "text": "data tampering, code execution",
+                    "title": "Impacts"
+                },
+                {
+                    "category": "details",
+                    "text": "6361051",
+                    "title": "defect"
+                }
+            ],
+            "product_status": {
+                "fixed": [
+                    "all_platforms_nvidia_ufm_enterprise__lts_2023_no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_",
+                    "all_platforms_nvidia_ufm_enterprise__lts_2024_no_lts_update_version_will_be_availableuse_lts2025_versions_if_applicable_",
+                    "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_6_23_30",
+                    "ufm_enterprise_nvidia_ufm_enterprise__ga_6_25_1",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_2_5_1",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_2_3_30",
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_1_14_30",
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_1_16_1"
+                ],
+                "known_affected": [
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_1_14_29",
+                    "ufm_enterprise_nvidia_ufm_enterprise__ga_0_to_6_25_0",
+                    "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_1_16_0",
+                    "all_platforms_nvidia_ufm_enterprise__lts_2024_all_versions_only_if_sharp_was_explicitly_enabled",
+                    "all_platforms_nvidia_ufm_enterprise__lts_2023_all_versions_only_if_sharp_was_explicitly_enabled",
+                    "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_0_to_6_23_29",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_2_5_0",
+                    "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_2_3_29"
+                ]
+            },
+            "references": [
+                {
+                    "category": "external",
+                    "summary": "NVD",
+                    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47608"
+                },
+                {
+                    "category": "external",
+                    "summary": "Mitre",
+                    "url": "https://www.cve.org/CVERecord?id=CVE-2026-47608"
+                }
+            ],
+            "release_date": "2026-12-22T00:00:00Z",
+            "remediations": [
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 6.25.1.",
+                    "product_ids": [
+                        "ufm_enterprise_nvidia_ufm_enterprise__ga_0_to_6_25_0"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 1.16.1.",
+                    "product_ids": [
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_1_16_0"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 2.5.1.",
+                    "product_ids": [
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_2_5_0"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version No LTS update version will be available-use LTS-2025 versions if applicable..",
+                    "product_ids": [
+                        "all_platforms_nvidia_ufm_enterprise__lts_2023_all_versions_only_if_sharp_was_explicitly_enabled"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version No LTS update version will be available-use LTS-2025 versions if applicable..",
+                    "product_ids": [
+                        "all_platforms_nvidia_ufm_enterprise__lts_2024_all_versions_only_if_sharp_was_explicitly_enabled"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 6.23.30.",
+                    "product_ids": [
+                        "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_0_to_6_23_29"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 1.14.30.",
+                    "product_ids": [
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_1_14_29"
+                    ]
+                },
+                {
+                    "category": "vendor_fix",
+                    "details": "Upgrade to version 2.3.30.",
+                    "product_ids": [
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_2_3_29"
+                    ]
+                }
+            ],
+            "scores": [
+                {
+                    "cvss_v3": {
+                        "attackComplexity": "HIGH",
+                        "attackVector": "ADJACENT_NETWORK",
+                        "availabilityImpact": "HIGH",
+                        "baseScore": 8.0,
+                        "baseSeverity": "HIGH",
+                        "confidentialityImpact": "HIGH",
+                        "integrityImpact": "HIGH",
+                        "privilegesRequired": "LOW",
+                        "scope": "CHANGED",
+                        "userInteraction": "NONE",
+                        "vectorString": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+                        "version": "3.1"
+                    },
+                    "products": [
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_1_14_29",
+                        "ufm_enterprise_nvidia_ufm_enterprise__ga_0_to_6_25_0",
+                        "ufm_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_1_16_0",
+                        "all_platforms_nvidia_ufm_enterprise__lts_2024_all_versions_only_if_sharp_was_explicitly_enabled",
+                        "all_platforms_nvidia_ufm_enterprise__lts_2023_all_versions_only_if_sharp_was_explicitly_enabled",
+                        "ufm_enterprise_nvidia_ufm_enterprise__lts_2025_0_to_6_23_29",
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__ga_0_to_2_5_0",
+                        "ufm_xdr_enterprise_appliance_nvidia_ufm_enterprise__lts_2025_0_to_2_3_29"
+                    ]
+                }
+            ]
+        }
+    ]
+}

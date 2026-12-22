@@ -2,6 +2,9 @@
 
 | Bulletin ID | Title | Initial Publication Date | Updated Publication Date | CVEs |
 |-------------|-------|-------------------------|-------------------------|------|
+| [5864](5864/5864.md) | Security Bulletin: -  NVIDIA Unified Fabric Manager - December 2026 | 2026-12-22 | 2026-12-22 | [CVE-2026-47607](5864/CVE-2026-47607.json), [CVE-2026-47608](5864/CVE-2026-47608.json) |
+| [5913](5913/5913.md) | Security Bulletin: NVIDIA labs-OO-Agents for Linux - December 2026 | 2026-12-22 | 2026-12-22 | [CVE-2026-47460](5913/CVE-2026-47460.json), [CVE-2026-47457](5913/CVE-2026-47457.json) |
+| [5916](5916/5916.md) | Security Bulletin: NVIDIA Dynamo - December 2026 | 2026-12-22 | 2026-12-22 | [CVE-2026-67461](5916/CVE-2026-67461.json), [CVE-2026-65146](5916/CVE-2026-65146.json), [CVE-2026-47474](5916/CVE-2026-47474.json), [CVE-2026-67467](5916/CVE-2026-67467.json), [CVE-2026-67468](5916/CVE-2026-67468.json), [CVE-2026-67469](5916/CVE-2026-67469.json), [CVE-2026-67470](5916/CVE-2026-67470.json), [CVE-2026-67471](5916/CVE-2026-67471.json), [CVE-2026-67457](5916/CVE-2026-67457.json), [CVE-2026-67463](5916/CVE-2026-67463.json), [CVE-2026-67458](5916/CVE-2026-67458.json), [CVE-2026-67459](5916/CVE-2026-67459.json), [CVE-2026-67460](5916/CVE-2026-67460.json) |
 | [5939](5939/5939.md) | Security Bulletin: Isaac SIM - December 2026 | 2026-12-15 | 2026-12-15 | [CVE-2026-24256](5939/CVE-2026-24256.json), [CVE-2026-67464](5939/CVE-2026-67464.json) |
 | [5945](5945/5945.md) | Security Bulletin: NVIDIA NeMo Automodel 0.6.0 - December 2026 | 2026-12-15 | 2026-12-15 | [CVE-2026-147768](5945/CVE-2026-147768.json) |
 | [5948](5948/5948.md) | Security Bulletin: NVIDIA Isaac-GR00T - December 2026 | 2026-12-15 | 2026-12-15 | [CVE-2026-133313](5948/CVE-2026-133313.json), [CVE-2026-47446](5948/CVE-2026-47446.json) |
